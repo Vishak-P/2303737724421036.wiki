@@ -15,7 +15,7 @@ SELECT * FROM SalesRecords;
 
 ![image](https://github.com/user-attachments/assets/dcd32087-848b-4b87-a260-0b8c1f774bbd)
 
-GROUP BY
+## GROUP BY
 CREATE TABLE SalesRecords (
     sale_id INT PRIMARY KEY,
     product_name VARCHAR(100),
@@ -34,6 +34,7 @@ FROM SalesRecords
 GROUP BY product_name;
 ![image](https://github.com/user-attachments/assets/f7002a1c-9e63-409e-9abd-a06b4898223f)
 
+## HAVING
 CREATE TABLE SalesRecords (
     sale_id INT PRIMARY KEY,
     product_name VARCHAR(100),
