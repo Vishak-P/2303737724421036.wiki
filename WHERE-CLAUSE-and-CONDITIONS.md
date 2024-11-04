@@ -1,3 +1,4 @@
+## CREATE TABLE
 CREATE TABLE employees (
     id INT PRIMARY KEY,
     name VARCHAR(50),
@@ -5,7 +6,6 @@ CREATE TABLE employees (
     salary DECIMAL(10, 2)
 );
 
--- Step 2: Insert new values into the employees table
 INSERT INTO employees (id, name, jobdesp, salary) VALUES 
 (1, 'Vishak', 'Software Engineer', 70000.00), 
 (2, 'Charan', 'Data Analyst', 65000.00), 
